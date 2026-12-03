@@ -1,0 +1,25 @@
+# Siteclick Private AI — official downloads
+
+This repository distributes signed installers and update metadata only.
+Application source code and development history are maintained separately and are not published here.
+
+## Downloads
+
+See [Releases](https://github.com/Siteclick/private-ai-releases/releases) for available signed installers and their SHA-256 checksums.
+Choose your operating system and processor architecture. macOS `arm64` is for Apple Silicon; do not install it on Intel Macs.
+Only platforms with an attached installer are available. Windows and Linux downloads will be added when their packages are verified.
+
+## Updating
+
+Close Siteclick Private AI before running the new installer. Install over the existing application; do not delete the application data directory. Your documents, indexes and settings are stored separately from the installed application.
+Keep a local backup before upgrading. Existing versions without the update channel enabled require a manual download.
+
+The stable update manifest is [releases.json](https://raw.githubusercontent.com/Siteclick/private-ai-releases/main/releases.json).
+Each entry identifies the version, platform, immutable download URL, byte size and SHA-256 checksum. Downloading an installer does not install it automatically.
+Checking or downloading an update contacts GitHub; company documents, prompts and conversation history are not uploaded.
+
+## Publication rules
+
+Only verified signed installers, public release notes and checksums belong here. Never upload source archives, models, documents, user profiles, credentials, signing keys or private build logs.
+GitHub may automatically display source ZIP/TAR links for this repository; these contain only these public distribution files, not the application source.
+A public download does not grant an open-source licence to the application. Bundled third-party licences continue to apply.
