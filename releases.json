@@ -1,1 +1,13 @@
-{"schema_version": 1, "releases": []}
+{
+  "schema_version": 1,
+  "releases": [
+    {
+      "version": "0.2.2",
+      "platform": "darwin-arm64",
+      "filename": "Siteclick-Private-AI-0.2.2-macos-arm64.pkg",
+      "size": 166943854,
+      "sha256": "291d803ba457ef51f86864464c07dfcab5795468fc6e914a7859e62f7b288d4c",
+      "url": "https://github.com/Siteclick/private-ai-releases/releases/download/v0.2.2/Siteclick-Private-AI-0.2.2-macos-arm64.pkg"
+    }
+  ]
+}
