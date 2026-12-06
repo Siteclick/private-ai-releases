@@ -24,6 +24,14 @@
       "size": 167004779,
       "sha256": "3cfadf236c854cdd81e7444bfe82ad8a4f47fa1167a2086dda5c610ca596aa4d",
       "url": "https://github.com/Siteclick/private-ai-releases/releases/download/v0.2.11/Siteclick-Private-AI-0.2.11-macos-arm64.pkg"
+    },
+    {
+      "version": "0.2.11",
+      "platform": "windows-amd64",
+      "filename": "Siteclick-Private-AI-0.2.11-windows-x64.exe",
+      "size": 141852392,
+      "sha256": "5e0aaa2ac4c1dd4d16d3ac55a3f9335a83b187c42c784aecbe59cbc7b6bbc666",
+      "url": "https://github.com/Siteclick/private-ai-releases/releases/download/v0.2.11/Siteclick-Private-AI-0.2.11-windows-x64.exe"
     }
   ]
 }

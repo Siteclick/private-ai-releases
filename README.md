@@ -9,7 +9,7 @@ Current verified macOS Apple Silicon release: [0.2.11](https://github.com/Sitecl
 
 See [Releases](https://github.com/Siteclick/private-ai-releases/releases) for available signed installers and their SHA-256 checksums.
 Choose your operating system and processor architecture. macOS `arm64` is for Apple Silicon; do not install it on Intel Macs.
-Only platforms with an attached installer are available. Windows and Linux downloads will be added when their packages are verified.
+Only platforms with an attached installer are available. Windows x64 0.2.11 is available as a SITECLICK S.R.L. signed EXE with a verified timestamp and SHA-256; the owner confirmed upgrade data preservation without reindexing. Use `SHA256SUMS-windows.txt` for Windows. Linux downloads are not available yet.
 
 ## Updating
 
