@@ -13,7 +13,7 @@ Historical installed verification: the 0.2.10 → 0.2.11 upgrade and same-versio
 
 See [Releases](https://github.com/Siteclick/private-ai-releases/releases) for available signed installers and their SHA-256 checksums.
 Choose your operating system and processor architecture. macOS `arm64` is for Apple Silicon; do not install it on Intel Macs.
-Only platforms with an attached installer are available. Windows x64 0.2.11 is available as a SITECLICK S.R.L. signed EXE with a verified timestamp and SHA-256; the owner confirmed upgrade data preservation without reindexing. Use `SHA256SUMS-windows.txt` for Windows. Linux downloads are not available yet.
+Only platforms with an attached installer are available. Windows x64 0.2.13 is available as a signed EXE; use `SHA256SUMS-windows.txt` for its checksum. Linux x86_64 0.2.13 is available as an OpenPGP-signed tar.gz; download its matching `.asc` signature, `SHA256SUMS-linux-x64.txt` and `siteclick-linux-release.asc` from the release. The Linux update channel was activated at the owner’s explicit request before native laptop acceptance. CI package upgrade/reinstall/rollback passed with unchanged synthetic profile bytes and mtimes; real Linux GUI/model/conversation acceptance is still pending. Linux installation remains manual. See the release notes for verification/install commands and the pinned public-key fingerprint.
 
 ## Updating
 
@@ -26,6 +26,6 @@ Checking or downloading an update contacts GitHub; company documents, prompts an
 
 ## Publication rules
 
-Only verified signed installers, public release notes and checksums belong here. Never upload source archives, models, documents, user profiles, credentials, signing keys or private build logs.
+Only verified signed installers, public release notes and checksums belong here. Never upload source archives, models, documents, user profiles, credentials, private signing keys or private build logs.
 GitHub may automatically display source ZIP/TAR links for this repository; these contain only these public distribution files, not the application source.
 A public download does not grant an open-source licence to the application. Bundled third-party licences continue to apply.
