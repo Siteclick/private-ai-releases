@@ -13,7 +13,26 @@ Historical installed verification: the 0.2.10 → 0.2.11 upgrade and same-versio
 
 See [Releases](https://github.com/Siteclick/private-ai-releases/releases) for available signed installers and their SHA-256 checksums.
 Choose your operating system and processor architecture. macOS `arm64` is for Apple Silicon; do not install it on Intel Macs.
-Only platforms with an attached installer are available. Windows x64 0.2.13 is available as a signed EXE; use `SHA256SUMS-windows.txt` for its checksum. Linux x86_64 0.2.13 is available as an OpenPGP-signed tar.gz; download its matching `.asc` signature, `SHA256SUMS-linux-x64.txt` and `siteclick-linux-release.asc` from the release. The Linux update channel was activated at the owner’s explicit request before native laptop acceptance. CI package upgrade/reinstall/rollback passed with unchanged synthetic profile bytes and mtimes; real Linux GUI/model/conversation acceptance is still pending. Linux installation remains manual. See the release notes for verification/install commands and the pinned public-key fingerprint.
+Only platforms with an attached installer are available.
+
+| Platform | Current signed release | Package |
+| --- | --- | --- |
+| macOS Apple Silicon | [0.2.13](https://github.com/Siteclick/private-ai-releases/releases/tag/v0.2.13) | Developer ID signed and notarized PKG |
+| Windows x64 | [0.2.13](https://github.com/Siteclick/private-ai-releases/releases/tag/v0.2.13) | Signed EXE |
+| Linux x86_64 | [0.2.14](https://github.com/Siteclick/private-ai-releases/releases/tag/v0.2.14) | OpenPGP-signed tar.gz |
+
+For Linux, download the matching `.asc` signature, `SHA256SUMS-linux-x64.txt` and
+`siteclick-linux-release.asc` from the same release. The pinned fingerprint is
+`4F9C4A33885ECDCC5AC01677A56B5F91DB8CE847`. Verify before extraction and follow
+`LINUX-INSTALLATION.md`. The 467.4 MiB archive is 2.85% smaller than 0.2.13 while
+retaining OCR, document extraction and audio. CI verified frozen dependencies,
+Qt JavaScript/browser-storage restart, installation/upgrade/reinstall/rollback
+with unchanged synthetic profile bytes and mtimes, signed updater preflight,
+invalid-signature rejection and cancellation. Physical Linux laptop, real model
+and complete signed update/relaunch acceptance remain pending. The owner explicitly
+requested publication and Linux channel activation before those manual checks.
+Linux 0.2.13 must be upgraded manually once to 0.2.14; the new client can offer
+**Install and relaunch** for subsequent signed Linux updates.
 
 ## Updating
 
@@ -21,7 +40,7 @@ Close Siteclick Private AI before running the new installer. Install over the ex
 Keep a local backup before upgrading. Existing versions without the update channel enabled require a manual download.
 
 The stable update manifest is [releases.json](https://raw.githubusercontent.com/Siteclick/private-ai-releases/main/releases.json).
-Each entry identifies the version, platform, immutable download URL, byte size and SHA-256 checksum. Downloading an installer does not install it automatically. Starting with Mac 0.2.12, a separate explicit Install and relaunch action can start the native installer; the manual installer remains available.
+Each entry identifies the version, platform, immutable download URL, byte size and SHA-256 checksum. Downloading an installer does not install it automatically. Starting with Mac 0.2.12 and Linux 0.2.14, a separate explicit Install and relaunch action can start the native installer; the manual installer remains available.
 Checking or downloading an update contacts GitHub; company documents, prompts and conversation history are not uploaded.
 
 ## Publication rules

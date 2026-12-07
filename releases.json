@@ -64,6 +64,14 @@
       "size": 504466724,
       "sha256": "be9768e2bfae5ec105add00e0f5a8b1a7b47fbfdfa117c7769f57221c6c29963",
       "url": "https://github.com/Siteclick/private-ai-releases/releases/download/v0.2.13/Siteclick-Private-AI-0.2.13-linux-x64.tar.gz"
+    },
+    {
+      "version": "0.2.14",
+      "platform": "linux-x86_64",
+      "filename": "Siteclick-Private-AI-0.2.14-linux-x64.tar.gz",
+      "size": 490101570,
+      "sha256": "e0102fcdb615b200e1e2465485540de3f3754bf71a14cfaf92885698d88f646e",
+      "url": "https://github.com/Siteclick/private-ai-releases/releases/download/v0.2.14/Siteclick-Private-AI-0.2.14-linux-x64.tar.gz"
     }
   ]
 }
