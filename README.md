@@ -5,7 +5,9 @@ Application source code and development history are maintained separately and ar
 
 ## Downloads
 
-Current signed/notarized macOS Apple Silicon release: [0.2.12](https://github.com/Siteclick/private-ai-releases/releases/tag/v0.2.12). It adds an explicit **Install and relaunch** action for subsequent compatible updates. The first upgrade from 0.2.11 or earlier remains a manual PKG installation. The owner will verify the new installed helper upgrade/relaunch locally; this trial is not represented as completed. Automated validation passed 4,235 real-runtime cases on five available models and 837 cases in the signed application.
+Current signed/notarized macOS Apple Silicon release: [0.2.13](https://github.com/Siteclick/private-ai-releases/releases/tag/v0.2.13). This version-only successor lets installed 0.2.12 clients test **Download → Install and relaunch**. It changes no AI behavior, models, runtimes, extraction compatibility, data schema or update helper. The actual signed helper installed in 0.2.12 accepted this package in verify-only mode. The owner's full installed upgrade/relaunch test is pending.
+
+The owner explicitly approved reuse of the unchanged 0.2.12 AI acceptance baseline (4,235 source cases and 837 frozen cases). The repeated 0.2.13 matrix was stopped incomplete and is not reported as a fresh full pass. Version 0.2.13 passed 1,528 Python tests, 188 JavaScript tests and native package verification. The first upgrade from 0.2.11 or earlier remains a manual PKG installation.
 
 Historical installed verification: the 0.2.10 → 0.2.11 upgrade and same-version reinstall preserved the tested documents, conversations, indexes and settings without reindexing. Superseded evaluation candidates are labelled as prereleases.
 
